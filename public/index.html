@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LimoHealth Personal Health Tracker</title>
+    <meta
+      name="description"
+      content="LimoHealth turns personal health tracking into a 5-second daily habit."
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero card">
+        <div class="hero-copy">
+          <p class="eyebrow">LimoHealth</p>
+          <h1>The hardest part of tracking health is starting.</h1>
+          <p class="hero-text">
+            Keep today’s essentials current, watch your recovery trends, and leave critical lab
+            flags impossible to miss.
+          </p>
+        </div>
+        <form id="quick-entry-form" class="quick-entry" aria-label="Quick entry form">
+          <label>
+            <span>Weight (lb)</span>
+            <input id="weight-input" name="weight_lb" type="number" inputmode="decimal" step="0.1" />
+          </label>
+          <label>
+            <span>Sleep hours</span>
+            <input id="sleep-input" name="sleep_hours" type="number" inputmode="decimal" step="0.1" />
+          </label>
+          <label>
+            <span>Water (oz)</span>
+            <input id="water-input" name="water_oz" type="number" inputmode="numeric" step="1" />
+          </label>
+          <button id="save-button" type="submit">Save today</button>
+        </form>
+        <p id="quick-entry-status" class="status" role="status" aria-live="polite"></p>
+      </header>
+
+      <section class="content-grid">
+        <section id="week-summary" class="card section-card">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">This week</p>
+              <h2>Week Summary</h2>
+            </div>
+            <p class="section-note">Progress against your active goals.</p>
+          </div>
+          <div id="summary-tiles" class="summary-tiles"></div>
+        </section>
+
+        <section id="lab-flags" class="card section-card lab-card">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Priority follow-up</p>
+              <h2>Unaddressed Lab Flags (2026-01-26)</h2>
+            </div>
+          </div>
+          <div id="lab-flags-list" class="lab-flags-list"></div>
+          <p class="lab-caption">Book a follow-up appointment.</p>
+        </section>
+      </section>
+
+      <section class="card section-card charts-card">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Rolling history</p>
+            <h2>Trend Charts</h2>
+          </div>
+          <p class="section-note">Recent steps, weight, sleep, and recovery pace.</p>
+        </div>
+        <div class="charts-grid">
+          <article class="chart-panel">
+            <div class="chart-head">
+              <h3>Steps</h3>
+              <span>Last 30 days</span>
+            </div>
+            <div class="chart-body">
+              <canvas id="steps-chart" aria-label="Steps chart"></canvas>
+              <p id="steps-empty" class="chart-empty" hidden>Start logging to see your trends</p>
+            </div>
+          </article>
+          <article class="chart-panel">
+            <div class="chart-head">
+              <h3>Weight</h3>
+              <span>Last 90 days</span>
+            </div>
+            <div class="chart-body">
+              <canvas id="weight-chart" aria-label="Weight chart"></canvas>
+              <p id="weight-empty" class="chart-empty" hidden>Start logging to see your trends</p>
+            </div>
+          </article>
+          <article class="chart-panel">
+            <div class="chart-head">
+              <h3>Sleep Hours</h3>
+              <span>Last 30 days</span>
+            </div>
+            <div class="chart-body">
+              <canvas id="sleep-chart" aria-label="Sleep chart"></canvas>
+              <p id="sleep-empty" class="chart-empty" hidden>Start logging to see your trends</p>
+            </div>
+          </article>
+          <article class="chart-panel">
+            <div class="chart-head">
+              <h3>Resting HR</h3>
+              <span>Last 30 days</span>
+            </div>
+            <div class="chart-body">
+              <canvas id="resting-chart" aria-label="Resting heart rate chart"></canvas>
+              <p id="resting-empty" class="chart-empty" hidden>Start logging to see your trends</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
