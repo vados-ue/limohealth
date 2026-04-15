@@ -1,0 +1,17 @@
+[Unit]
+Description=LimoHealth personal health tracker
+After=network.target
+
+[Service]
+Type=simple
+User=limohealth
+Group=limohealth
+WorkingDirectory=/opt/limohealth
+Environment=PORT=3003
+EnvironmentFile=/opt/limohealth/data/.env
+ExecStart=/usr/bin/env node server.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
