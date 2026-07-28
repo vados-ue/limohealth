@@ -51,11 +51,19 @@ body {
 }
 
 .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   margin: 0 0 8px;
   font-size: 0.8rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--teal);
+}
+
+.brand-mark {
+  height: 22px;
+  width: auto;
 }
 
 h1,

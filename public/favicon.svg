@@ -1,0 +1,43 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d2438"/>
+      <stop offset="1" stop-color="#07131f"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="0.18" cy="0.12" r="0.7">
+      <stop offset="0" stop-color="#35b7c8" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#35b7c8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="0.85" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#6279d8" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#6279d8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heart" x1="0.15" y1="0.1" x2="0.85" y2="0.95">
+      <stop offset="0" stop-color="#73d9d6"/>
+      <stop offset="0.45" stop-color="#35b7c8"/>
+      <stop offset="1" stop-color="#6279d8"/>
+    </linearGradient>
+    <clipPath id="heartClip">
+      <path d="M 654.5 240 C 590.75 240 536.375 290.625 512 344.5 C 487.625 290.625 433.25 240 369.5 240 C 283.25 240 212 311.25 212 397.5 C 212 573.75 390.125 620.625 512 795 C 626.375 620.625 812 570 812 397.5 C 812 311.25 740.75 240 654.5 240 Z"/>
+    </clipPath>
+    <clipPath id="rounded">
+      <rect width="1024" height="1024" rx="232"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <rect width="1024" height="1024" fill="url(#bg)"/>
+    <rect width="1024" height="1024" fill="url(#glowTeal)"/>
+    <rect width="1024" height="1024" fill="url(#glowIndigo)"/>
+
+    <path d="M 654.5 240 C 590.75 240 536.375 290.625 512 344.5 C 487.625 290.625 433.25 240 369.5 240 C 283.25 240 212 311.25 212 397.5 C 212 573.75 390.125 620.625 512 795 C 626.375 620.625 812 570 812 397.5 C 812 311.25 740.75 240 654.5 240 Z"
+          fill="url(#heart)"/>
+
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="96,520 386,520 436,520 466,568 512,376 558,614 594,520 928,520"
+                stroke="#e9fbff" stroke-opacity="0.22" stroke-width="44"/>
+      <polyline points="96,520 386,520 436,520 466,568 512,376 558,614 594,520 928,520"
+                stroke="#ffffff" stroke-width="44" clip-path="url(#heartClip)"/>
+    </g>
+  </g>
+</svg>

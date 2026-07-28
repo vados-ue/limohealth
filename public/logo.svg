@@ -1,0 +1,22 @@
+<svg viewBox="60 190 904 660" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heart" x1="0.15" y1="0.1" x2="0.85" y2="0.95">
+      <stop offset="0" stop-color="#73d9d6"/>
+      <stop offset="0.45" stop-color="#35b7c8"/>
+      <stop offset="1" stop-color="#6279d8"/>
+    </linearGradient>
+    <clipPath id="heartClip">
+      <path d="M 654.5 240 C 590.75 240 536.375 290.625 512 344.5 C 487.625 290.625 433.25 240 369.5 240 C 283.25 240 212 311.25 212 397.5 C 212 573.75 390.125 620.625 512 795 C 626.375 620.625 812 570 812 397.5 C 812 311.25 740.75 240 654.5 240 Z"/>
+    </clipPath>
+  </defs>
+
+  <path d="M 654.5 240 C 590.75 240 536.375 290.625 512 344.5 C 487.625 290.625 433.25 240 369.5 240 C 283.25 240 212 311.25 212 397.5 C 212 573.75 390.125 620.625 512 795 C 626.375 620.625 812 570 812 397.5 C 812 311.25 740.75 240 654.5 240 Z"
+        fill="url(#heart)"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="96,520 386,520 436,520 466,568 512,376 558,614 594,520 928,520"
+              stroke="#9db8c4" stroke-opacity="0.45" stroke-width="44"/>
+    <polyline points="96,520 386,520 436,520 466,568 512,376 558,614 594,520 928,520"
+              stroke="#ffffff" stroke-width="44" clip-path="url(#heartClip)"/>
+  </g>
+</svg>
